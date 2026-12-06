@@ -3,6 +3,160 @@
 <channel><title>Neura Trade</title><link>https://neuratrade.ru/about/trade/</link><description>Открытый эксперимент Neura Trade: DEMO-боты, итоги только в %. Не финансовый совет. Создано с помощью ИИ.</description><language>ru</language>
 <atom:link href="https://neuratrade.ru/about/trade/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>📘 Термин дня · Маржа</title>
+<link>https://neuratrade.ru/about/trade/post-269/</link>
+<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-269/</guid>
+<pubDate>Sun, 06 Dec 2026 18:30:01 +0300</pubDate>
+<media:rating scheme="urn:simple">nonadult</media:rating>
+<category>format-post</category>
+<category>index</category>
+<category>comment-all</category>
+<description>Маржа — залог, который биржа держит под открытую позицию. Начальная нужна для входа, поддерживающая — минимум, ниже которого начинается ликвидация.</description>
+<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
+<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
+<content:encoded><![CDATA[<p>📘 Термин дня · Маржа</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>📘 Термин дня · Маржа</p><p>Маржа — залог, который биржа держит под открытую позицию. Начальная нужна для входа, поддерживающая — минимум, ниже которого начинается ликвидация.</p><p>▪️ Пример: позиция на 1000 при плече 10× требует около 100 начальной маржи. В режиме кросс-маржи под риском весь баланс счёта, в изолированном — только залог этой позиции.</p><p>🧭 Что это значит: чем меньше запас над поддерживающей маржой, тем ближе ликвидация. Это важнее, чем цена входа.</p><p>#термин_дня #neura<br>Neura — данные без шума</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/269">https://t.me/neuratrade/269</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
+</item>
+<item>
+<title>🔍 Разбор сделки · DEMO</title>
+<link>https://neuratrade.ru/about/trade/post-267/</link>
+<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-267/</guid>
+<pubDate>Sun, 06 Dec 2026 14:05:00 +0300</pubDate>
+<media:rating scheme="urn:simple">nonadult</media:rating>
+<category>format-post</category>
+<category>index</category>
+<category>comment-all</category>
+<description>ERA/USDT · SHORT · Binance Futures</description>
+<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
+<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
+<content:encoded><![CDATA[<p>🔍 Разбор сделки · DEMO</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>🔍 Разбор сделки · DEMO</p><p>ERA/USDT · SHORT · Binance Futures</p><p>💵 Вход 0,0414 → выход 0,0393<br>📈 +4,98% цены · ⏱ 10 ч 6 мин<br>🎯 Закрыто с прибылью</p><p>Почему так: вход совпал с импульсом, цена дошла до цели. Мы не забираем мелкий плюс — ждём от +10% цены, дальше ведём трейлинг.</p><p>Вывод: одна такая сделка перекрывает два стопа по −5%. На этом и строится система.</p><p>Не финансовый совет.</p><p>#разбор</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/267">https://t.me/neuratrade/267</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
+</item>
+<item>
+<title>📘 Термин дня · Бессрочный фьючерс</title>
+<link>https://neuratrade.ru/about/trade/post-263/</link>
+<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-263/</guid>
+<pubDate>Sat, 05 Dec 2026 18:30:06 +0300</pubDate>
+<media:rating scheme="urn:simple">nonadult</media:rating>
+<category>format-post</category>
+<category>index</category>
+<category>comment-all</category>
+<description>Бессрочный фьючерс (perpetual) — контракт на цену актива без даты экспирации. Можно зарабатывать и на росте (лонг), и на падении (шорт), обычно с плечом.</description>
+<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
+<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
+<content:encoded><![CDATA[<p>📘 Термин дня · Бессрочный фьючерс</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>📘 Термин дня · Бессрочный фьючерс</p><p>Бессрочный фьючерс (perpetual) — контракт на цену актива без даты экспирации. Можно зарабатывать и на росте (лонг), и на падении (шорт), обычно с плечом.</p><p>▪️ Пример: шорт BTC-перпетуала выигрывает, если цена падает. Итог зависит от движения цены, размера позиции, комиссий и funding за всё время удержания.</p><p>🧭 Что это значит: все наши фьючерсные DEMO-боты торгуют именно перпетуалами на Binance и Bybit.</p><p>#термин_дня #neura<br>Neura — данные без шума</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/263">https://t.me/neuratrade/263</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
+</item>
+<item>
+<title>🔍 Разбор сделки · DEMO</title>
+<link>https://neuratrade.ru/about/trade/post-262/</link>
+<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-262/</guid>
+<pubDate>Sat, 05 Dec 2026 14:05:00 +0300</pubDate>
+<media:rating scheme="urn:simple">nonadult</media:rating>
+<category>format-post</category>
+<category>index</category>
+<category>comment-all</category>
+<description>JCT/USDT · SHORT · Binance Futures</description>
+<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
+<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
+<content:encoded><![CDATA[<p>🔍 Разбор сделки · DEMO</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>🔍 Разбор сделки · DEMO</p><p>JCT/USDT · SHORT · Binance Futures</p><p>💵 Вход 0,001403 → выход 0,000925<br>📈 +34,60% цены · ⏱ 34 ч 36 мин<br>🎯 Закрыто с прибылью</p><p>Почему так: вход совпал с импульсом, цена дошла до цели. Мы не забираем мелкий плюс — ждём от +10% цены, дальше ведём трейлинг.</p><p>Вывод: одна такая сделка перекрывает два стопа по −5%. На этом и строится система.</p><p>Не финансовый совет.</p><p>#разбор</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/262">https://t.me/neuratrade/262</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
+</item>
+<item>
+<title>📘 Термин дня · Спот</title>
+<link>https://neuratrade.ru/about/trade/post-258/</link>
+<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-258/</guid>
+<pubDate>Fri, 04 Dec 2026 18:30:25 +0300</pubDate>
+<media:rating scheme="urn:simple">nonadult</media:rating>
+<category>format-post</category>
+<category>index</category>
+<category>comment-all</category>
+<description>Спот — покупка самого актива с поставкой «здесь и сейчас»: купили BTC — он ваш. Без плеча нельзя потерять больше вложенного и нет платежей funding.</description>
+<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
+<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
+<content:encoded><![CDATA[<p>📘 Термин дня · Спот</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>📘 Термин дня · Спот</p><p>Спот — покупка самого актива с поставкой «здесь и сейчас»: купили BTC — он ваш. Без плеча нельзя потерять больше вложенного и нет платежей funding.</p><p>▪️ Пример: купили на споте на 100 условных единиц, цена упала на 30% — позиция стоит 70. Ликвидации нет, но и шорт на обычном споте не открыть.</p><p>🧭 Что это значит: в наших DEMO-сводках спот и фьючерсы считаются отдельно: у них разные издержки и механика.</p><p>#термин_дня #neura<br>Neura — данные без шума</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/258">https://t.me/neuratrade/258</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
+</item>
+<item>
+<title>🔍 Разбор сделки · DEMO</title>
+<link>https://neuratrade.ru/about/trade/post-252/</link>
+<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-252/</guid>
+<pubDate>Thu, 03 Dec 2026 14:05:00 +0300</pubDate>
+<media:rating scheme="urn:simple">nonadult</media:rating>
+<category>format-post</category>
+<category>index</category>
+<category>comment-all</category>
+<description>MARSCOIN/USDT · LONG · Binance Spot</description>
+<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
+<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
+<content:encoded><![CDATA[<p>🔍 Разбор сделки · DEMO</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>🔍 Разбор сделки · DEMO</p><p>MARSCOIN/USDT · LONG · Binance Spot</p><p>💵 Вход 0,0342 → выход 0,0392<br>📈 +14,39% цены · ⏱ 16 ч 1 мин<br>🎯 Закрыто с прибылью</p><p>Почему так: вход совпал с импульсом, цена дошла до цели. Мы не забираем мелкий плюс — ждём от +10% цены, дальше ведём трейлинг.</p><p>Вывод: одна такая сделка перекрывает два стопа по −5%. На этом и строится система.</p><p>Не финансовый совет.</p><p>#разбор</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/252">https://t.me/neuratrade/252</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
+</item>
+<item>
+<title>📘 Термин дня · Дивидендная отсечка</title>
+<link>https://neuratrade.ru/about/trade/post-247/</link>
+<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-247/</guid>
+<pubDate>Wed, 02 Dec 2026 18:30:07 +0300</pubDate>
+<media:rating scheme="urn:simple">nonadult</media:rating>
+<category>format-post</category>
+<category>index</category>
+<category>comment-all</category>
+<description>Дата, на которую компания фиксирует список акционеров для выплаты дивидендов. Сделки рассчитываются в режиме T+1, поэтому последний торговый день, сделка в который ещё попадает в реестр, обычно на оди</description>
+<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
+<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
+<content:encoded><![CDATA[<p>📘 Термин дня · Дивидендная отсечка</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>📘 Термин дня · Дивидендная отсечка</p><p>Дата, на которую компания фиксирует список акционеров для выплаты дивидендов. Сделки рассчитываются в режиме T+1, поэтому последний торговый день, сделка в который ещё попадает в реестр, обычно на один рабочий день раньше отсечки.</p><p>▪️ Пример: в учебном календаре отсечка показана как дата, после которой цена бумаги часто снижается примерно на размер дивиденда, — это механизм расчётов, а не торговый сигнал.</p><p>🧭 Что это значит: отсечка — факт календаря, а не рекомендация.</p><p>#термин_дня #neura<br>Neura — данные без шума</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/247">https://t.me/neuratrade/247</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
+</item>
+<item>
+<title>📘 Термин дня · IMOEX</title>
+<link>https://neuratrade.ru/about/trade/post-241/</link>
+<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-241/</guid>
+<pubDate>Tue, 01 Dec 2026 18:30:01 +0300</pubDate>
+<media:rating scheme="urn:simple">nonadult</media:rating>
+<category>format-post</category>
+<category>index</category>
+<category>comment-all</category>
+<description>Основной индекс акций Мосбиржи. У нас это учебная линейка для сравнения, не объект рекомендации.</description>
+<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
+<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
+<content:encoded><![CDATA[<p>📘 Термин дня · IMOEX</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>📘 Термин дня · IMOEX</p><p>Основной индекс акций Мосбиржи. У нас это учебная линейка для сравнения, не объект рекомендации.</p><p>▪️ Пример: учебные счета Invest показывают рядом с IMOEX за то же окно, в процентах.</p><p>🧭 Что это значит: индекс в витрине — ориентир сравнения, не идея «купить рынок».</p><p>#термин_дня #neura<br>Neura — данные без шума</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/241">https://t.me/neuratrade/241</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
+</item>
+<item>
+<title>🔍 Разбор сделки · DEMO</title>
+<link>https://neuratrade.ru/about/trade/post-240/</link>
+<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-240/</guid>
+<pubDate>Tue, 01 Dec 2026 14:05:00 +0300</pubDate>
+<media:rating scheme="urn:simple">nonadult</media:rating>
+<category>format-post</category>
+<category>index</category>
+<category>comment-all</category>
+<description>TRUMP/USDT · LONG · Binance Spot</description>
+<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
+<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
+<content:encoded><![CDATA[<p>🔍 Разбор сделки · DEMO</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>🔍 Разбор сделки · DEMO</p><p>TRUMP/USDT · LONG · Binance Spot</p><p>💵 Вход 0,72 → выход 0,799<br>📈 +10,75% цены · ⏱ 30 ч 45 мин<br>🎯 Закрыто с прибылью</p><p>Почему так: вход совпал с импульсом, цена дошла до цели. Мы не забираем мелкий плюс — ждём от +10% цены, дальше ведём трейлинг.</p><p>Вывод: одна такая сделка перекрывает два стопа по −5%. На этом и строится система.</p><p>Не финансовый совет.</p><p>#разбор</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/240">https://t.me/neuratrade/240</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
+</item>
+<item>
+<title>🏆 Битва бирж · ноябрь</title>
+<link>https://neuratrade.ru/about/trade/post-237/</link>
+<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-237/</guid>
+<pubDate>Tue, 01 Dec 2026 09:15:05 +0300</pubDate>
+<media:rating scheme="urn:simple">nonadult</media:rating>
+<category>format-post</category>
+<category>index</category>
+<category>comment-all</category>
+<description>🥈 Binance: −8,76% · 623 сделок · винрейт 38% 🥇 Bybit: −5,60% · 376 сделок · винрейт 33%</description>
+<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
+<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
+<content:encoded><![CDATA[<p>🏆 Битва бирж · ноябрь</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>🏆 Битва бирж · ноябрь</p><p>🥈 Binance: −8,76% · 623 сделок · винрейт 38%<br>🥇 Bybit: −5,60% · 376 сделок · винрейт 33%</p><p>• Binance спот: −3,42% (213, 29%)<br>• Binance фьючерсы: −14,11% (410, 43%)<br>• Bybit спот: −1,30% (80, 29%)<br>• Bybit фьючерсы: −9,90% (296, 34%)</p><p>Победитель месяца — Bybit (на 3,16 п.п. лучше).<br>Проценты — от стартового DEMO-капитала счёта.<br>DEMO-счета бирж. ⚠️ Не финансовый совет.<br>#итог #биржи</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/237">https://t.me/neuratrade/237</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
+</item>
+<item>
+<title>🔍 Разбор сделки · DEMO</title>
+<link>https://neuratrade.ru/about/trade/post-229/</link>
+<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-229/</guid>
+<pubDate>Mon, 30 Nov 2026 14:05:04 +0300</pubDate>
+<media:rating scheme="urn:simple">nonadult</media:rating>
+<category>format-post</category>
+<category>index</category>
+<category>comment-all</category>
+<description>PARTI/USDT · LONG · Binance Spot</description>
+<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
+<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
+<content:encoded><![CDATA[<p>🔍 Разбор сделки · DEMO</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>🔍 Разбор сделки · DEMO</p><p>PARTI/USDT · LONG · Binance Spot</p><p>💵 Вход 0,0404 → выход 0,0437<br>📈 +7,95% цены · ⏱ 30 ч 4 мин<br>🎯 Закрыто с прибылью</p><p>Почему так: вход совпал с импульсом, цена дошла до цели. Мы не забираем мелкий плюс — ждём от +10% цены, дальше ведём трейлинг.</p><p>Вывод: одна такая сделка перекрывает два стопа по −5%. На этом и строится система.</p><p>Не финансовый совет.</p><p>#разбор</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/229">https://t.me/neuratrade/229</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
+</item>
+<item>
 <title>🔍 Разбор сделки · DEMO</title>
 <link>https://neuratrade.ru/about/trade/post-221/</link>
 <guid isPermaLink="true">https://neuratrade.ru/about/trade/post-221/</guid>
@@ -272,170 +426,5 @@
 <enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
 <media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
 <content:encoded><![CDATA[<p>🔍 Разбор сделки · DEMO</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>🔍 Разбор сделки · DEMO</p><p>MMT/USDT · LONG · Binance Spot</p><p>💵 Вход 0,237 → выход 0,2722<br>📈 +14,62% цены · ⏱ 3 ч 11 мин<br>🎯 Закрыто с прибылью</p><p>Почему так: вход совпал с импульсом, цена дошла до цели. Мы не забираем мелкий плюс — ждём от +10% цены, дальше ведём трейлинг.</p><p>Вывод: одна такая сделка перекрывает два стопа по −5%. На этом и строится система.</p><p>Не финансовый совет.</p><p>#разбор</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/143">https://t.me/neuratrade/143</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
-</item>
-<item>
-<title>📊 Что такое DEMO-счёт и зачем только проценты</title>
-<link>https://neuratrade.ru/about/trade/post-140/</link>
-<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-140/</guid>
-<pubDate>Thu, 19 Nov 2026 12:00:07 +0300</pubDate>
-<media:rating scheme="urn:simple">nonadult</media:rating>
-<category>native-draft</category>
-<category>format-post</category>
-<category>index</category>
-<category>comment-all</category>
-<description>Мы показываем результаты учебного DEMO-счёта. Деньги на нём не настоящие: это песочница, чтобы смотреть, как ведёт себя стратегия, а не считать «заработанное».</description>
-<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
-<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
-<content:encoded><![CDATA[<p>📊 Что такое DEMO-счёт и зачем только проценты</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>📊 Что такое DEMO-счёт и зачем только проценты</p><p>Мы показываем результаты учебного DEMO-счёта. Деньги на нём не настоящие: это песочница, чтобы смотреть, как ведёт себя стратегия, а не считать «заработанное».</p><p>Поэтому в канале и на сайте neuratrade.ru вы увидите только проценты: например, +0,32% или −1,03% от стартового капитала. Суммы в валюте легко вводят в заблуждение. Один и тот же +0,32% при разном стартовом капитале кажется то «крупнее», то «мельче», чем есть на самом деле.</p><p>Это не призыв торговать и не прогноз. Мы просто объясняем, как читать наши цифры.</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/140">https://t.me/neuratrade/140</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
-</item>
-<item>
-<title>📘 Термин дня · Просадка</title>
-<link>https://neuratrade.ru/about/trade/post-136/</link>
-<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-136/</guid>
-<pubDate>Wed, 18 Nov 2026 18:30:04 +0300</pubDate>
-<media:rating scheme="urn:simple">nonadult</media:rating>
-<category>native-draft</category>
-<category>format-post</category>
-<category>index</category>
-<category>comment-all</category>
-<description>Просадка — насколько счёт опустился ниже своего предыдущего максимума. Это главный показатель того, какой «минус по пути» пришлось пережить.</description>
-<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
-<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
-<content:encoded><![CDATA[<p>📘 Термин дня · Просадка</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>📘 Термин дня · Просадка</p><p>Просадка — насколько счёт опустился ниже своего предыдущего максимума. Это главный показатель того, какой «минус по пути» пришлось пережить.</p><p>▪️ Пример: счёт вырос до 110% от старта, затем упал до 99%. От пика это −10%, а от старта −1%. Обе цифры верны, но отвечают на разные вопросы.</p><p>#термин_дня #neura<br>Neura — данные без шума</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/136">https://t.me/neuratrade/136</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
-</item>
-<item>
-<title>📘 Термин дня · Ставка финансирования (funding)</title>
-<link>https://neuratrade.ru/about/trade/post-123/</link>
-<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-123/</guid>
-<pubDate>Tue, 17 Nov 2026 18:30:05 +0300</pubDate>
-<media:rating scheme="urn:simple">nonadult</media:rating>
-<category>native-draft</category>
-<category>format-post</category>
-<category>index</category>
-<category>comment-all</category>
-<description>У бессрочных фьючерсов нет даты экспирации, поэтому цену контракта держат рядом со спотом периодическими платежами между лонгами и шортами. На Binance и Bybit это обычно раз в 8 часов, но у части конт</description>
-<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
-<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
-<content:encoded><![CDATA[<p>📘 Термин дня · Ставка финансирования (funding)</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>📘 Термин дня · Ставка финансирования (funding)</p><p>У бессрочных фьючерсов нет даты экспирации, поэтому цену контракта держат рядом со спотом периодическими платежами между лонгами и шортами. На Binance и Bybit это обычно раз в 8 часов, но у части контрактов чаще.</p><p>▪️ Пример: ставка +0,01% — лонги платят шортам 0,01% от размера позиции за каждый период. При отрицательной ставке платят шорты.</p><p>🧭 Что это значит: сделка может закрыться «в ноль» по цене, но дать минус из-за funding и комиссий. В DEMO-отчёте funding показываем отдельно.</p><p>#термин_дня #neura<br>Neura — данные без шума</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/123">https://t.me/neuratrade/123</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
-</item>
-<item>
-<title>🔍 Разбор сделки · DEMO</title>
-<link>https://neuratrade.ru/about/trade/post-122/</link>
-<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-122/</guid>
-<pubDate>Tue, 17 Nov 2026 14:05:00 +0300</pubDate>
-<media:rating scheme="urn:simple">nonadult</media:rating>
-<category>native-draft</category>
-<category>format-post</category>
-<category>index</category>
-<category>comment-all</category>
-<description>LIT/USDT · LONG · Bybit Spot</description>
-<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
-<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
-<content:encoded><![CDATA[<p>🔍 Разбор сделки · DEMO</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>🔍 Разбор сделки · DEMO</p><p>LIT/USDT · LONG · Bybit Spot</p><p>💵 Вход 2,6105 → выход 2,9273<br>📈 +11,91% цены · ⏱ 12 ч 38 мин<br>🎯 Закрыто с прибылью</p><p>Почему так: вход совпал с импульсом, цена дошла до цели. Мы не забираем мелкий плюс — ждём от +10% цены, дальше ведём трейлинг.</p><p>Вывод: одна такая сделка перекрывает два стопа по −5%. На этом и строится система.</p><p>Не финансовый совет.</p><p>#разбор</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/122">https://t.me/neuratrade/122</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
-</item>
-<item>
-<title>🔄 Обновление · Luxor Commander: Хакеры взломали платформу Luxor и перенаправили мощности биткоин-майнеров</title>
-<link>https://neuratrade.ru/about/trade/post-119/</link>
-<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-119/</guid>
-<pubDate>Mon, 16 Nov 2026 22:01:37 +0300</pubDate>
-<media:rating scheme="urn:simple">nonadult</media:rating>
-<category>native-draft</category>
-<category>format-article</category>
-<category>index</category>
-<category>comment-all</category>
-<description>▪️ Метод: ошибка логики протокола ▪️ Сети: Bitcoin ▪️ Компания Luxor Technology сообщила о взломе платформы управления майнинговыми фермами Commander. ▪️ Злоумышленники изменили настройки оборудования</description>
-<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
-<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
-<content:encoded><![CDATA[<p>🔄 Обновление · Luxor Commander: Хакеры взломали платформу Luxor и перенаправили мощности биткоин-майнеров</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>🔄 Обновление · Luxor Commander: Хакеры взломали платформу Luxor и перенаправили мощности биткоин-майнеров</p><p>▪️ Метод: ошибка логики протокола<br>▪️ Сети: Bitcoin<br>▪️ Компания Luxor Technology сообщила о взломе платформы управления майнинговыми фермами Commander.<br>▪️ Злоумышленники изменили настройки оборудования клиентов и перенаправили его вычислительные мощности в сторонний майнинг-пул.<br>▪️ Подтверждают: DefiLlama, ForkLog</p><p>🧭 Что это значит: Взломы бьют по токену пострадавшего проекта и по доверию к площадке; цифры обычно уточняются в первые часы.</p><p>🕒 Событие: 15.11.2026 (дата по DefiLlama) · обновление: 16.11.2026, 22:00 МСК<br>Источники: DefiLlama, ForkLog<br>🔗 Первоисточник: <a href="https://forklog.com/news/hakery-vzlomali-platformu-luxor-i-perenapravili-moshhnosti-bitkoin-majnerov">https://forklog.com/news/hakery-vzlomali-platformu-luxor-i-perenapravili-moshhnosti-bitkoin-majnerov</a><br>🔗 Подтверждение: <a href="https://defillama.com/hacks">https://defillama.com/hacks</a></p><p>#взлом #обновление</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/119">https://t.me/neuratrade/119</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
-</item>
-<item>
-<title>📘 Термин дня · Кредитное плечо</title>
-<link>https://neuratrade.ru/about/trade/post-117/</link>
-<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-117/</guid>
-<pubDate>Mon, 16 Nov 2026 18:30:02 +0300</pubDate>
-<media:rating scheme="urn:simple">nonadult</media:rating>
-<category>native-draft</category>
-<category>format-post</category>
-<category>index</category>
-<category>comment-all</category>
-<description>Плечо показывает, во сколько раз позиция больше залога (маржи) под неё. Оно усиливает и прибыль, и убыток в одинаковой пропорции.</description>
-<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
-<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
-<content:encoded><![CDATA[<p>📘 Термин дня · Кредитное плечо</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>📘 Термин дня · Кредитное плечо</p><p>Плечо показывает, во сколько раз позиция больше залога (маржи) под неё. Оно усиливает и прибыль, и убыток в одинаковой пропорции.</p><p>▪️ Пример: при плече 5× движение цены на 1% меняет результат примерно на 5% от залога. Движение на −20% против позиции при 5× съедает почти весь залог.</p><p>🧭 Что это значит: процент «от цены» и процент «от залога» — разные числа. Мы всегда подписываем, от чего считан процент.</p><p>#термин_дня #neura<br>Neura — данные без шума</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/117">https://t.me/neuratrade/117</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
-</item>
-<item>
-<title>📘 Термин дня · Стоп-лосс</title>
-<link>https://neuratrade.ru/about/trade/post-107/</link>
-<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-107/</guid>
-<pubDate>Sun, 15 Nov 2026 18:30:00 +0300</pubDate>
-<media:rating scheme="urn:simple">nonadult</media:rating>
-<category>native-draft</category>
-<category>format-post</category>
-<category>index</category>
-<category>comment-all</category>
-<description>Стоп-лосс — заранее заданный уровень, при котором позиция закрывается, чтобы ограничить убыток. Его ставят до входа, а не в момент, когда цена уже идёт против сделки.</description>
-<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
-<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
-<content:encoded><![CDATA[<p>📘 Термин дня · Стоп-лосс</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>📘 Термин дня · Стоп-лосс</p><p>Стоп-лосс — заранее заданный уровень, при котором позиция закрывается, чтобы ограничить убыток. Его ставят до входа, а не в момент, когда цена уже идёт против сделки.</p><p>▪️ Пример: вход в лонг по 100, стоп на 98 — плановый убыток около −2% от цены. Фактический итог может быть хуже: цена успевает сдвинуться, а ещё есть комиссия.</p><p>🧭 Что это значит: в наших DEMO-отчётах «закрыто по стопу» — это причина выхода, а результат считаем по реальной цене исполнения с учётом издержек.</p><p>#термин_дня #neura<br>Neura — данные без шума</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/107">https://t.me/neuratrade/107</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
-</item>
-<item>
-<title>🔍 Разбор сделки · DEMO</title>
-<link>https://neuratrade.ru/about/trade/post-100/</link>
-<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-100/</guid>
-<pubDate>Sat, 14 Nov 2026 14:05:04 +0300</pubDate>
-<media:rating scheme="urn:simple">nonadult</media:rating>
-<category>native-draft</category>
-<category>format-post</category>
-<category>index</category>
-<category>comment-all</category>
-<description>BLESS/USDT · LONG · Binance Futures</description>
-<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
-<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
-<content:encoded><![CDATA[<p>🔍 Разбор сделки · DEMO</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>🔍 Разбор сделки · DEMO</p><p>BLESS/USDT · LONG · Binance Futures</p><p>💵 Вход 0,00813 → выход 0,00893<br>📈 +5,20% цены · ⏱ 111 ч 24 мин<br>🎯 Закрыто с прибылью</p><p>Почему так: вход совпал с импульсом, цена дошла до цели. Мы не забираем мелкий плюс — ждём от +10% цены, дальше ведём трейлинг.</p><p>Вывод: одна такая сделка перекрывает два стопа по −5%. На этом и строится система.</p><p>Не финансовый совет.</p><p>#разбор</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/100">https://t.me/neuratrade/100</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
-</item>
-<item>
-<title>🔍 Разбор сделки · DEMO</title>
-<link>https://neuratrade.ru/about/trade/post-95/</link>
-<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-95/</guid>
-<pubDate>Fri, 13 Nov 2026 14:05:04 +0300</pubDate>
-<media:rating scheme="urn:simple">nonadult</media:rating>
-<category>native-draft</category>
-<category>format-post</category>
-<category>index</category>
-<category>comment-all</category>
-<description>VVV/USDT · LONG · Bybit Futures</description>
-<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
-<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
-<content:encoded><![CDATA[<p>🔍 Разбор сделки · DEMO</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>🔍 Разбор сделки · DEMO</p><p>VVV/USDT · LONG · Bybit Futures</p><p>💵 Вход 19,216 → выход 18,255<br>📉 −5,11% цены · ⏱ 56 ч 21 мин<br>🛑 Закрыто по стопу</p><p>Почему так: вход не подтвердился, цена пошла против позиции и дошла до стопа −5%.</p><p>Вывод: стоп сработал как задумано — убыток ограничен заранее. Это нормальная часть системы.</p><p>Не финансовый совет.</p><p>#разбор</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/95">https://t.me/neuratrade/95</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
-</item>
-<item>
-<title>📊 Neura Trade · итог дня · 11.11 · DEMO</title>
-<link>https://neuratrade.ru/about/trade/post-86/</link>
-<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-86/</guid>
-<pubDate>Wed, 11 Nov 2026 20:40:04 +0300</pubDate>
-<media:rating scheme="urn:simple">nonadult</media:rating>
-<category>native-draft</category>
-<category>format-post</category>
-<category>index</category>
-<category>comment-all</category>
-<description>За сегодня: +1,03% Закрыто сделок: 7 · удачных 86% Открыто позиций: 18</description>
-<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
-<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
-<content:encoded><![CDATA[<p>📊 Neura Trade · итог дня · 11.11 · DEMO</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>📊 Neura Trade · итог дня · 11.11 · DEMO</p><p>За сегодня: +1,03%<br>Закрыто сделок: 7 · удачных 86%<br>Открыто позиций: 18</p><p>• S4Trend (Binance, 5m): −0,22%<br>• S4FSample (Bybit, 1h) (остановлен): —<br>• Спот-боты выключены<br>🔍 Сверено с биржей: 11 из 11 закрытых сделок</p><p>Ария: день в плюсе — правила не меняем.</p><p>Это DEMO-счета (не реальные деньги). Не финансовый совет.</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/86">https://t.me/neuratrade/86</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
-</item>
-<item>
-<title>🔍 Разбор сделки · DEMO</title>
-<link>https://neuratrade.ru/about/trade/post-83/</link>
-<guid isPermaLink="true">https://neuratrade.ru/about/trade/post-83/</guid>
-<pubDate>Wed, 11 Nov 2026 14:05:00 +0300</pubDate>
-<media:rating scheme="urn:simple">nonadult</media:rating>
-<category>native-draft</category>
-<category>format-post</category>
-<category>index</category>
-<category>comment-all</category>
-<description>IDOL/USDT · LONG · Binance Futures</description>
-<enclosure url="https://neuratrade.ru/about/trade/cover.png" type="image/png" length="352434"/>
-<media:content url="https://neuratrade.ru/about/trade/cover.png" type="image/png" medium="image" width="1920" height="1080"/>
-<content:encoded><![CDATA[<p>🔍 Разбор сделки · DEMO</p><p><img src="https://neuratrade.ru/about/trade/cover.png" alt="Neura Trade" width="1920" height="1080"></p><p>🔍 Разбор сделки · DEMO</p><p>IDOL/USDT · LONG · Binance Futures</p><p>💵 Вход 0,02982 → выход 0,03205<br>📈 +7,28% цены · ⏱ 20 ч 2 мин<br>🎯 Закрыто с прибылью</p><p>Почему так: вход совпал с импульсом, цена дошла до цели. Мы не забираем мелкий плюс — ждём от +10% цены, дальше ведём трейлинг.</p><p>Вывод: одна такая сделка перекрывает два стопа по −5%. На этом и строится система.</p><p>Не финансовый совет.</p><p>#разбор</p><p>Оригинал в Telegram: <a href="https://t.me/neuratrade/83">https://t.me/neuratrade/83</a></p><p>DEMO · Не финансовый совет · Создано с помощью ИИ</p>]]></content:encoded>
 </item>
 </channel></rss>
